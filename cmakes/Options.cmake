@@ -4,7 +4,6 @@ option(PDJE_DEV_TEST "Enable legacy/manual dev test executables" OFF)
 
 option(PDJE_BENCHMARK "Enable benchmark codes" OFF)
 
-option(PDJE_SWIG_BUILD "Enable build with multiple languages" OFF)
 option(PDJE_DYNAMIC "Make Shared Library" OFF)
 
 option(PDJE_RTTI_FORCE_OFF "turn off frtti option with force" OFF)

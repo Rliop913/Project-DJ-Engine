@@ -134,7 +134,6 @@ endfunction(PDJE_COMPILE_OPTION)
 #     set(cmake_c_compiler clang)
 #     set(cmake_cxx_compiler clang++)
 # endif()
-set_property(SOURCE PDJE_swig.i PROPERTY CPLUSPLUS ON)
 
 if(NOT WIN32)
   string(APPEND CMAKE_CXX_FLAGS_RELWITHDEBINFO_INIT " -O3")

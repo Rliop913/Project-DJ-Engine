@@ -18,7 +18,6 @@ verification surface. Target and label availability is defined by
 | util fuzzy/scalar/text | `include/util/function/fuzzy/`, `include/util/function/scalar/`, `include/util/function/text/` | `cmakes/src/UTIL/UTILsrc.cmake` when compiled | util | public API changes only |
 | C ABI | `include/core/interface/CPDJE_interface.h`, `include/input/CPDJE_Input.h`, `include/judge/CPDJE_Judge.h`, and adjacent `.cpp` files | top-level `CMakeLists.txt`, `cmakes/tests/CAbiTests.cmake` | cabi, then affected labels | runtime |
 | Cap'n Proto schema/translation | `third_party/Capnp/`, `include/core/db/Capnp/` | `cmakes/findPackages.cmake`, core source lists | core | schema compatibility |
-| Python/C# bindings | `PDJE_swig.i`, `swig_python/`, `swig_csharp/` | `cmakes/ADD_SWIGS.cmake` | approved SWIG build | wrapped public API |
 | options, dependencies, targets | `cmakes/Options.cmake`, `cmakes/findPackages.cmake`, top-level `CMakeLists.txt`, `CMakePresets.json` | changed CMake or bootstrap file | approved host suite | none |
 | unit or manual test wiring | `tests/unit/`, `include/tests/` | `cmakes/tests/units/`, `cmakes/tests/CAbiTests.cmake`, `cmakes/tests/DevTests.cmake` | owning label or manual target | none |
 | agent documentation | `AGENTS.md`, `AGENT_DOCS/` | [MAINTENANCE.md](MAINTENANCE.md) | static documentation checks | none |

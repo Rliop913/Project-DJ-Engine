@@ -302,13 +302,6 @@ endif()
 
 
 
-# Swig Option
-
-
-
-if(PDJE_SWIG_BUILD)
-  include(cmakes/ADD_SWIGS.cmake)
-endif()
 
 
 include(GNUInstallDirs)

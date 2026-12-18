@@ -643,16 +643,6 @@ main(int argc, char **argv)
         WBCH("FLAG Deactivate()")
         auto deactres = engine->player->Deactivate();
 
-        // auto editor = engine->GetEditorObject();
-        // editor->UpdateLog<EDIT_ARG_MIX>();
-        // editor->UpdateLog<EDIT_ARG_KEY_VALUE>();
-        // editor->UpdateLog<EDIT_ARG_NOTE>();
-        // editor->UpdateLog<EDIT_ARG_MUSIC>();
-
-        // editor->GetLogWithJSONGraph<EDIT_ARG_MIX>();
-        // editor->GetLogWithJSONGraph<EDIT_ARG_KEY_VALUE>();
-        // editor->GetLogWithJSONGraph<EDIT_ARG_NOTE>();
-        // editor->GetLogWithJSONGraph<EDIT_ARG_MUSIC>("music name");
         // auto core_line = engine->PullOutDataLine();
         // core_line.preRenderedData;
         // core_line.maxCursor;

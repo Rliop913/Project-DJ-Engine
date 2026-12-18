@@ -20,7 +20,6 @@ Prerequisites:
 
 - C++20 compatible compiler
 - CMake 3.23 or later for the checked-in preset workflow
-- SWIG when `PDJE_SWIG_BUILD=ON`
 - OpenSSL
 - [Conan](https://conan.io/)
   

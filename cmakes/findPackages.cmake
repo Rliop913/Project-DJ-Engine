@@ -478,11 +478,3 @@ endfunction(setOpenCLRuntimeShimReqLib)
 include_directories(${nlohmann_json_SOURCE_DIR}/include)
 include_directories(${sql_amalgam_SOURCE_DIR})
 include_directories(${cppcodec_SOURCE_DIR})
-
-
-
-if(PDJE_SWIG_BUILD)
-
-find_package(SWIG REQUIRED)
-include(UseSWIG)
-endif()
